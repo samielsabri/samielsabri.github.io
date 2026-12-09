@@ -13,7 +13,7 @@ subtitle:
   <div style="flex: 1; min-width: 300px;">
     <div style="font-family: var(--font-body); line-height: 1.6; color: var(--text);">
       <p style="margin-bottom: 20px;">
-        Welcome to my personal website and project portfolio! I am <strong>Sami El Sabri</strong>, a public health analyst, epidemiologist, and data scientist. Currently, I am a <strong>Clarendon Scholar at the University of Oxford</strong> completing an MSc in Global Health Science & Epidemiology.
+        Welcome to my personal website and project portfolio! I am <strong>Sami El Sabri</strong>, a public health analyst, epidemiologist, and data scientist. Currently, I am a Research Data Scientist at GEMINI, a province-wide hospital data network at Unity Health Toronto improving public health and patient outcomes. Previously, I was a <strong>Clarendon Scholar at the University of Oxford</strong> and completed an MSc in Global Health Science & Epidemiology.
       </p>
       
       <p style="margin-bottom: 30px;">
